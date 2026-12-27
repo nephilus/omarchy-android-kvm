@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nephilus.android-kvm",
+  "name": "Android KVM",
+  "version": "1.0.0",
+  "author": "nephilus",
+  "description": "Choose how to share your keyboard and mouse with Android.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Android KVM",
+    "description": "Switch between USB, automatic, wireless and off.",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

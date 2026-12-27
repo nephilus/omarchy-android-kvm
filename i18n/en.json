@@ -1,0 +1,11 @@
+{
+  "title": "Android KVM",
+  "tooltip": "Android KVM: %1",
+  "usb": "USB only",
+  "auto": "Auto (USB first)",
+  "wireless": "Wireless only",
+  "off": "Off",
+  "usingUsb": "Controlling via USB",
+  "usingWireless": "Controlling wirelessly",
+  "failed": "Could not switch modes. Check android-kvm.service."
+}
