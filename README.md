@@ -6,15 +6,16 @@ leads to your phone.
 
 ## Install
 
-The widget controls `android-kvm.service`. It needs the
-[`feat/usb-aoa-fallback` branch of the Android KVM fork](https://github.com/nephilus/android-kvm/tree/feat/usb-aoa-fallback),
-not the upstream daemon. Install Python 3.11 or newer. ADB modes also need
+The widget controls `android-kvm.service`. Use the
+[Linux x86-64 release of the Android KVM fork](https://github.com/nephilus/android-kvm/releases/latest),
+not the upstream daemon. No Rust toolchain or source checkout is needed.
+Install Python 3.11 or newer. ADB modes also need
 `adb`, `scrcpy` and `wl-clipboard` for text sharing on Wayland.
 For automatic wireless discovery, install `avahi`, `python-dbus` and
 `python-gobject` and make sure `avahi-daemon.service` is running. USB and
 manual entry don't require Avahi.
 
-1. [Set up the user service and Omarchy drop-in](https://github.com/nephilus/android-kvm/blob/feat/usb-aoa-fallback/README.md#omarchy-bar-widget).
+1. [Install the daemon, updater and user service](https://github.com/nephilus/android-kvm/blob/feat/usb-aoa-fallback/README.md#install-on-omarchy).
 2. Install the widget and choose where it appears on the bar:
 
    ```sh
@@ -142,9 +143,12 @@ before adding another. See the [configuration example](https://github.com/nephil
 ## Update
 
 ```sh
+android-kvm-update
 omarchy plugin update nephilus.android-kvm
 ```
 
-This updates the widget, not the daemon. When upgrading from the menu with
-Auto, rebuild the fork and restart the service first. If the old menu still
-appears, run `omarchy restart shell` to reload it.
+The first command verifies and installs the latest daemon release. Return
+control to the laptop first. If the binary changes, KVM restarts in the same
+mode or stays **Off**. The second command updates just the widget. If you're
+using a source build, [migrate to the binary release](https://github.com/nephilus/android-kvm/blob/feat/usb-aoa-fallback/README.md#install-on-omarchy)
+before using `android-kvm-update`.
