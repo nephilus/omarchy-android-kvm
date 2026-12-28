@@ -5,6 +5,12 @@
   "auto": "Auto (USB first)",
   "wireless": "Wireless only",
   "off": "Off",
+  "position": "Phone position",
+  "left": "Left",
+  "top": "Above",
+  "bottom": "Below",
+  "right": "Right",
+  "positionFailed": "Could not set phone position. Check android-kvm/config.toml.",
   "usingUsb": "Controlling via USB",
   "usingWireless": "Controlling wirelessly",
   "failed": "Could not switch modes. Check android-kvm.service."
